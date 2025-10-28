@@ -1,7 +1,5 @@
 # Brain imaging data
 *.nii.gz
-
-# DSI Studio files
 *.src.gz
 *.fib.gz
 
