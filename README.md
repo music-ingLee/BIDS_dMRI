@@ -1,15 +1,3 @@
-# BIDS_dMRI
+# BIDS_dMRI Project
 
-This repository contains BIDS-formatted dMRI data for brain imaging research.
-
-## Project Structure
-
-- `sub-*`: Subject-specific directories
-  - `ses-*`: Session-specific directories
-    - `anat`: Anatomical scans
-    - `dwi`: Diffusion-weighted imaging scans
-    - `fmap`: Field maps
-
-## Getting Started
-
-Further instructions will be added here.
+이것은 BIDS dMRI 데이터 처리를 위한 프로젝트입니다.
